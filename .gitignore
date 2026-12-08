@@ -1,0 +1,42 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+cookies.txt
+
+# Sessão e cache do WhatsApp Web / Puppeteer
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Base de dados SQLite e dados gerados em runtime
+data/bot.sqlite
+data/bot.sqlite-wal
+data/bot.sqlite-shm
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+data/user_avatars*/
+data/custom_stickers/
+
+# Logs e ficheiros temporários
+logs/
+*.log
+*.tmp
+*.temp
+*.bak_*
+*.backup-*
+*.save
+tmp/
+temp/
+coverage/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+node_modules/
+.wwebjs_cache/
+data/custom_stickers/
+data/user_avatars*/

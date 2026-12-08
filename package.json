@@ -1,0 +1,32 @@
+{
+  "name": "riki-nation-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp com RPG, economia virtual, minijogos e stickers",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "postinstall": "node scripts/patch-whatsapp-auth-polling.cjs && node scripts/patch-whatsapp-navigation.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@google/genai": "^3.8.0",
+    "axios": "^1.7.9",
+    "better-sqlite3": "^12.2.0",
+    "dotenv": "^16.6.1",
+    "fb-downloader-scrapper": "^3.0.1",
+    "instagram-url-direct": "^2.0.7",
+    "puppeteer": "24.40.0",
+    "puppeteer-core": "24.40.0",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "github:wwebjs/whatsapp-web.js#064a3d5a5a3dce1281a6a12740b5a7051339d154"
+  },
+  "overrides": {
+    "whatsapp-web.js": {
+      "puppeteer": "$puppeteer"
+    }
+  }
+}
